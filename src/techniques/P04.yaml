@@ -43,6 +43,9 @@
   references:
   - text: 'Oygenblik, Yagemann, Zhang, Mastali, Park, Saltaformaggio (2024) — AI Psychiatry: Forensic Investigation of Deep Learning Networks in Memory Images. 33rd USENIX Security Symposium (USENIX Security 24), pp. 1687–1704, §5.1 (rehosting)'
     status: active
+  - text: Ouyang, Zhang, Harman, Wang (2024) — An Empirical Study of the Non-determinism of ChatGPT in Code
+      Generation. ACM Transactions on Software Engineering and Methodology. doi:10.1145/3697010
+    status: active
 - id: T0401.001
   name: Exact / State-Matched Replay
   phase: P04

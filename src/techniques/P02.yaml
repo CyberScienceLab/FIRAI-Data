@@ -28,6 +28,9 @@
       technology — Security techniques — Guidelines for identification, collection, acquisition and
       preservation of digital evidence, 5.4.4 Acquisition'
     status: active
+  - text: 'Kent, Chevalier, Grance, Dang (2006) — NIST SP 800-86: Guide to Integrating Forensic Techniques
+      into Incident Response, §§3.1.2, 4.2.2. National Institute of Standards and Technology. doi:10.6028/NIST.SP.800-86'
+    status: active
 - id: T0202
   name: Live Process/Accelerator Memory Acquisition
   phase: P02
@@ -64,6 +67,10 @@
     status: active
   - text: 'Gruhn, Freiling (2016) — Evaluating Atomicity, and Integrity of Correct Memory Acquisition Methods.
       Digital Investigation 16 (DFRWS EU 2016), S1–S10. doi:10.1016/j.diin.2016.01.003'
+    status: active
+  - text: 'Bellekens, Paul, Irvine, Tachtatzis, Atkinson, Kirkham, Renfrew (2015) — Data Remanence and Digital
+      Forensic Investigation for CUDA Graphics Processing Units. IEEE/IFIP Workshop on Security for Emerging
+      Distributed Network Technologies (DISSECT 2015)'
     status: active
 - id: T0203
   name: Interaction Log Acquisition
@@ -184,6 +191,9 @@
   - text: 'Jeong, Lee, Park (2025) — LangurTrace: Forensic analysis of local LLM applications. Forensic
       Science International: Digital Investigation 54, 301987. doi:10.1016/j.fsidi.2025.301987'
     status: active
+  - text: Ouyang, Zhang, Harman, Wang (2024) — An Empirical Study of the Non-determinism of ChatGPT in Code
+      Generation. ACM Transactions on Software Engineering and Methodology. doi:10.1145/3697010
+    status: active
 - id: T0206
   name: Black-Box Interaction Capture
   phase: P02
@@ -222,11 +232,13 @@
   readiness_measures:
   - id: R0007
     relationship: enabling
-  notes: 'Lifecycle applicability does the honest work: applicable at Data-prep/Training/Fine-tuning;
-    rarely at Deployment without provider cooperation or legal process. Access to training data held
-    by a provider is an open gap (G0005). Once access is lawful, acquiring a dataset is ordinary data
-    acquisition with hashing. Court-ordered inspection gives access but produces no copy and no hash,
-    so it does not complete acquisition.'
+  notes: 'Applicable at Collect and Process Data, Build and Use Model, and Verify and Validate. Rarely
+    applicable at Deploy and Use, and at Operate and Monitor, without provider cooperation or legal
+    process. Access to training data held by a provider is an open gap (G0005). Once access is lawful,
+    acquiring a dataset is ordinary data acquisition with hashing. Where the dataset is too large to copy
+    whole, a documented logical acquisition of the relevant subset is acceptable (ISO/IEC 27037, 5.4.4).
+    Court-ordered inspection gives access but produces no copy and no hash, so it does not complete
+    acquisition.'
   lifecycle_stages:
   - stage: Collect and Process Data
     applicability: applicable
@@ -249,7 +261,7 @@
     status: active
   - text: 'International Organization for Standardization & IEC (2012) — ISO/IEC 27037:2012: Information
       technology — Security techniques — Guidelines for identification, collection, acquisition and
-      preservation of digital evidence, 5.4.3 Collection and 5.4.4 Acquisition'
+      preservation of digital evidence, 5.4.4 Acquisition'
     status: active
 - id: T0208
   name: Chain of Custody for AI Artifacts
@@ -265,7 +277,7 @@
     base: Demonstrated
     qualification: artifact-file custody
   readiness_measures: []
-  notes: Custody anchors at Collection, maintained through all phases. Black-box collections (T0206 investigator
+  notes: Custody anchors at collection or acquisition and is maintained through all phases. Black-box collections (T0206 investigator
     logs) also require custody.
   lifecycle_stages:
   - stage: Collect and Process Data
