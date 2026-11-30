@@ -69,7 +69,7 @@
     Seed overlays:
 
     US Daubert/FRE 702
-    Proposed FRE 707 (as of the U.S. Courts Advisory Committee's May 2026 report, not yet ripe for amendment, revised version expected Fall 2026)
+    Proposed FRE 707 (not in force). At its May 7, 2026 meeting the Advisory Committee on Evidence Rules withdrew the rule as published for comment and took a revised draft (Version 2) back for further study. Its October 15, 2026 meeting held an expert panel on AI-generated evidence. The agenda for that meeting listed no vote on Rule 707, and its minutes had not been published. Last verified: November 27, 2026.
     Frye
     Canadian Mohan/White Burgess
 
@@ -89,6 +89,13 @@
   references:
   - text: Advisory Committee on Evidence Rules (2026) — Report of the Advisory Committee on Evidence Rules.
       United States Courts
+    status: active
+  - text: 'Advisory Committee on Evidence Rules (2026) — Minutes of the Meeting of May 7, 2026, Part IV: Artificial
+      Intelligence and Proposed Rule 707, pp. 12-16. United States Courts. https://www.uscourts.gov/sites/default/files/document/2026-05_minutes_of_the_spring_2026_advisory_committee_meeting.pdf'
+    status: active
+  - text: 'Advisory Committee on Evidence Rules (2026) — Agenda Book, October 15, 2026 Meeting, Tab III: Artificial
+      Intelligence and Proposed Rule 707 (Reporter''s memorandum, September 15, 2026), pp. 4-5 and 162. United
+      States Courts. https://www.uscourts.gov/sites/default/files/document/2026-10-evidence-rules-agenda-book.pdf'
     status: active
 - id: T0503
   name: Regulatory Reporting Alignment
