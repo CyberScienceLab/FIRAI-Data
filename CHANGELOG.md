@@ -33,6 +33,8 @@ The first public release, published as a request for community comment.
 
 - Principle 7 now says that every technique *will* state what it does and does
   not establish. Claim profiles are being written during the comment period.
+- Principle 11 now says that absence claims in v0.1 are provisional. Dated
+  searches are being recorded during the comment period.
 
 ### Removed
 

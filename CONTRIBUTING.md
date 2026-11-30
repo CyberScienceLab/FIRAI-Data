@@ -78,11 +78,13 @@ principles that govern any change, including ones made by maintainers.
     adversarial evasion, contested reliability — belong on the card, not in
     a changelog only maintainers see.
 
-11. **No categorical absence claim ships without a dated search behind it.**
-    "No method exists for X" is itself a claim. Before it ships, the search
-    that produced it — sources, terms, date, inclusion criteria — needs to
-    exist somewhere checkable (see `novelty-and-gap-method.md`), not just be
-    asserted from memory.
+11. **Every categorical absence claim will have a dated search behind it.**
+    "No method exists for X" is itself a claim. The search that produced it —
+    sources, terms, date, inclusion criteria — needs to exist somewhere
+    checkable (see `novelty-and-gap-method.md`), not just be asserted from
+    memory. In v0.1 the absence claims are provisional: only a few have a
+    search entry, and dated searches are being recorded during the comment
+    period. Until a record has an entry, read its absence claim as unverified.
 
 ## Adding or editing a technique
 
