@@ -5,7 +5,7 @@ All notable changes to FIRAI are recorded here. The format follows
 [Semantic Versioning](https://semver.org/). The current version is in the
 `VERSION` file.
 
-## [0.1.0] - Unreleased
+## [0.1.0] - 2026-11-30
 
 The first public release, published as a request for community comment.
 
