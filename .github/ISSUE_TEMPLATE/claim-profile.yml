@@ -1,0 +1,74 @@
+name: Write a claim profile
+description: Help explain what a technique can and cannot prove.
+title: "[Claim profile] "
+labels: ["claim-profile"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A claim profile says what a technique can prove, what it cannot, and when to stop.
+        You do not have to fill in every box. A partial profile still helps.
+        For a finished example, see [T0104 Evidence Source Inventory](https://firai.cybersciencelab.com/techniques/T0104/).
+
+        The FIRAI team reviews every submission before anything changes.
+
+  - type: input
+    id: record
+    attributes:
+      label: Which technique?
+      description: The technique ID, shown at the top of its page.
+      placeholder: T0206
+    validations:
+      required: true
+
+  - type: textarea
+    id: does_establish
+    attributes:
+      label: What can it prove?
+      description: Does establish. Include the conditions it depends on.
+    validations:
+      required: true
+
+  - type: textarea
+    id: does_not_establish
+    attributes:
+      label: What can it not prove?
+      description: Does not establish. What might someone wrongly conclude from the result?
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternative_propositions
+    attributes:
+      label: What else could explain the result?
+      description: Alternative propositions.
+
+  - type: textarea
+    id: corroboration_requirements
+    attributes:
+      label: What other evidence would back it up?
+      description: Corroboration requirements.
+
+  - type: textarea
+    id: quality_controls
+    attributes:
+      label: How do you do it properly?
+      description: Quality controls, such as checks, records to keep and tools to verify.
+
+  - type: textarea
+    id: stop_conditions
+    attributes:
+      label: When should an examiner not draw a conclusion?
+      description: Stop conditions.
+
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      description: >-
+        One per line, and say which answer each one supports. Mark any you have
+        not read yourself as not yet verified.
+      placeholder: |
+        Author, Year, Title (supports: what it can prove) (verified / not yet verified)
+    validations:
+      required: true
